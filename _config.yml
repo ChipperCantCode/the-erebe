@@ -1,0 +1,4 @@
+# Keep Erebot's instructions and launcher off erebe.art (they stay readable on GitHub).
+exclude:
+  - CLAUDE.md
+  - erebot/
